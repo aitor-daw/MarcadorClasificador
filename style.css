@@ -1,0 +1,123 @@
+h1,
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+#principal {
+    display: flex;
+    justify-content: space-around;
+    background-color: grey;
+    border-radius: 10px;
+}
+
+#local {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#nombreLocal {
+    text-align: center;
+    color: blue;
+}
+
+#contadorLocal {
+    border-radius: 10px;
+    background-color: blue;
+    margin: 10px;
+    padding: 7.5px;
+    color: black;
+}
+
+#visitante {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#nombreVisitante {
+    text-align: center;
+    color: palevioletred;
+}
+
+#contadorVisitante {
+    border-radius: 10px;
+    background-color: palevioletred;
+    margin: 10px;
+    padding: 7.5px;
+    color: black;
+}
+
+#sets {
+    text-align: center;
+}
+
+#contadoresSets {
+    display: flex;
+    justify-content: space-around;
+}
+
+#contadorSetLocal {
+    background-color: blue;
+    margin: 5px;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contadorSetVisitante {
+    background-color: palevioletred;
+    margin: 5px;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#formulario {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    display: none;
+}
+
+#tabla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table {
+    border-collapse: collapse;
+    border: solid grey 1px;
+}
+
+th,
+td,
+tr {
+    border: solid grey 1px;
+}
+
+th {
+    background-color: rgb(219, 219, 219);
+}
+
+button {
+    margin-top: 10px;
+}

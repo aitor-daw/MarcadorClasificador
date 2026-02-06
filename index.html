@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcador y Clasificación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Marcador y Clasificación</h1>
+    <div id="principal">
+        <div id="local">
+            <div id="nombreLocal">
+                <h4 id="textLoc" onclick="mostrarEquipo()">Equipo local</h4>
+                <div id="contadorLocal">
+                    <h4 id="numLoc" onclick="sumContLocal()">0</h4>
+                </div>
+            </div>
+        </div>
+        <div id="sets">
+            <div id="textoSets">
+                <h4>Sets</h4>
+                <div id="contadoresSets">
+                    <div id="contadorSetLocal">
+                        <h4 id="numSLoc">0</h4>
+                    </div>
+                    <div id="contadorSetVisitante">
+                        <h4 id="numSVis">0</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="visitante">
+            <div id="nombreVisitante">
+                <h4 id="textVis" onclick="mostrarEquipo()">Equipo visitante</h4>
+                <div id="contadorVisitante">
+                    <h4 id="numVis" onclick="sumContVisitante()">0</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="formulario">
+        <form action="#">
+            <input type="radio" name="equipo" value="local"> Local
+            <input type="radio" name="equipo" value="visitante"> Visitante <br><br>
+            <label>Nombre del equipo:
+                <input type="text" name="nombreEquipo">
+            </label><br><br>
+            <label>Color:
+                <input type="color" name="colorEquipo">
+            </label><br><br>
+            <input type="button" name="guardar" value="Guardar cambios" onclick="configurarEquipo()">
+        </form>
+    </div>
+    <h2>Partidos Jugados</h2>
+    <div id="tabla">
+        <table>
+            <thead>
+                <th>Local</th>
+                <th>Visitante</th>
+                <th>Resultado</th>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+        <button onclick="borrarTodo()">Borrar resultados</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
